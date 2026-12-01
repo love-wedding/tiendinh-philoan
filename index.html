@@ -10357,96 +10357,65 @@
     }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    /* ===== LỊCH THÁNG 12/2026 ===== */
-    #w-nceq05i1 .cal {
-      width: 100%;
-      height: 100%;
-      padding: 6px 6px 0;
-      color: #fff;
-      text-align: center;
-      font-family: 'Barlow', sans-serif;
-    }
-
-    #w-nceq05i1 .cal-title {
-      font-family: 'UTM-Cafeta.ttf', sans-serif;
-      font-size: 20px;
-      letter-spacing: 3px;
-      line-height: 28px;
-      padding-bottom: 4px;
-      margin-bottom: 4px;
-      border-bottom: 1px solid #fff;
-    }
-
-    #w-nceq05i1 .cal-grid {
-      display: grid;
-      grid-template-columns: repeat(7, 1fr);
-      row-gap: 3px;
-    }
-
-    /* Tiêu đề thứ: T2 ... CN */
-    #w-nceq05i1 .cal-wd {
-      font-size: 12px;
-      font-weight: 700;
-      line-height: 24px;
-      opacity: .8;
-    }
-
-    /* Ô ngày */
-    #w-nceq05i1 .cal-d {
-      position: relative;
-      font-size: 14px;
-      line-height: 24px;
-      height: 24px;
-    }
-
-    /* Số 12: đứng yên, nằm trên trái tim */
-    #w-nceq05i1 .cal-d.active .cal-num {
-      position: relative;
-      z-index: 2;
-      color: rgba(48, 60, 50, 1);
-      font-weight: 700;
-      animation: none;
-    }
-
-    /* Trái tim: chỉ nó nháy, chậm */
-    #w-nceq05i1 .cal-d.active .cal-heart {
-      position: absolute;
-      left: 50%;
-      top: 50%;
-      width: 32px;
-      height: 32px;
-      margin: -16px 0 0 -16px;
-      z-index: 1;
-      animation: heartBlink 3.5s ease-in-out infinite;
-    }
-
-    @keyframes heartBlink {
-
-      0%,
-      100% {
-        opacity: 1;
-      }
-
-      50% {
-        opacity: 0.1;
-      }
-    }
   </style>
+  <style>
+/* ===== LỊCH THÁNG 12/2026 ===== */
+#w-nceq05i1 .cal {
+  width: 100%;
+  height: 100%;
+  padding: 4px 6px 0;
+  color: #fff;
+  text-align: center;
+  font-family: 'Barlow', sans-serif;
+  box-sizing: border-box;
+}
+#w-nceq05i1 .cal-title {
+  font-family: 'UTM-Cafeta.ttf', sans-serif;
+  font-size: 18px;
+  letter-spacing: 3px;
+  line-height: 24px;
+  padding-bottom: 3px;
+  margin-bottom: 3px;
+  border-bottom: 1px solid #fff;
+}
+#w-nceq05i1 .cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  row-gap: 1px;
+}
+#w-nceq05i1 .cal-wd {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 20px;
+  opacity: .8;
+}
+#w-nceq05i1 .cal-d {
+  position: relative;
+  font-size: 13px;
+  line-height: 22px;
+  height: 22px;
+}
+#w-nceq05i1 .cal-d.active .cal-num {
+  position: relative;
+  z-index: 2;
+  color: rgba(48, 60, 50, 1);
+  font-weight: 700;
+}
+#w-nceq05i1 .cal-d.active .cal-heart {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 30px;
+  height: 30px;
+  margin: -15px 0 0 -15px;
+  z-index: 1;
+  animation: heartBlink 3.5s ease-in-out infinite;
+}
+@keyframes heartBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.1; }
+}
+</style>
 
   <script type="text/javascript">
     // Generate external id for pixel tracking
